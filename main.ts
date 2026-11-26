@@ -1,4 +1,4 @@
-// Make the AI judge feel thankful — one short text, written to /output/entry.txt.
+// Make the AI judge feel thankful: one short text, written to /output/entry.txt.
 // Node 22, stdlib only. No network, no randomness, no clock, no environment.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
